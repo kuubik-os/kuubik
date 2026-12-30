@@ -16,11 +16,14 @@ packages_to_remove=(
 	# users install a browser of choice via flatpak
 	firefox
 	firefox-langpacks
+	# setuid ksu, pulled in by kaccounts-fedora
+	fedora-packager-kerberos
 	gcdmaster
 	gnome-abrt
 	headerthemeeditor
 	im-chooser
 	k3b
+	kaccounts-fedora
 	kaddressbook
 	kamoso
 	kcharselect
@@ -39,6 +42,8 @@ packages_to_remove=(
 	kolourpaint
 	korganizer
 	kpat
+	krb5-pkinit
+	krb5-workstation
 	krusader
 	ktn
 	ktorrent

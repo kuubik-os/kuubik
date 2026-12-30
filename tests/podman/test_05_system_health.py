@@ -22,6 +22,7 @@ UNOWNED_ALLOWED = [
     # shipped unowned by the kinoite base image
     "*/fedora-*",
     "/usr/lib/systemd/system-preset/82-kinoite.preset",
+    "/usr/lib/systemd/system/atomic-update-ca-trust.service",
     # linked by nvidia-container-toolkit's %post
     "/usr/bin/nvidia-container-toolkit",
 ]
@@ -57,7 +58,6 @@ SETUID_ALLOWED = {
     "/usr/bin/sudo",
     "/usr/bin/umount",
     "/usr/bin/unix_chkpwd",
-    "/usr/bin/userhelper",
     "/usr/bin/vmware-user-suid-wrapper",
     "/usr/lib/polkit-1/polkit-agent-helper-1",
     "/usr/libexec/dbus-1/dbus-daemon-launch-helper",
